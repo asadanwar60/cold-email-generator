@@ -1,0 +1,20 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+langchain = "*"
+langchain-groq = "*"
+python-dotenv = "*"
+langchain-firecrawl = "*"
+streamlit = "*"
+qdrant-client = "*"
+langchain-huggingface = "*"
+sentence-transformers = "*"
+langchain-qdrant = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.14"
